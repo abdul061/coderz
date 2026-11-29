@@ -1,4 +1,5 @@
 import React from 'react'
+import { Link } from 'react-router-dom'
 import '../css/merge.css'
 function FooterLinks() {
   return (
@@ -12,12 +13,10 @@ function FooterLinks() {
         </p>
         <div className="spark-social-link-row">
 
-          <a
+          <Link
             aria-label="Instagram"
-            href="https://www.instagram.com/coderz_academy/"
+            to="https://www.instagram.com/coderz_academy/"
             className="spark-social-link w-inline-block"
-            target="_blank"
-            rel="noreferrer"
           >
             <div className="spark-social-icon-svg w-embed">
               {/* Instagram SVG */}
@@ -53,14 +52,12 @@ function FooterLinks() {
                 </defs>
               </svg>
             </div>
-          </a>
+          </Link>
 
-          <a
+          <Link
             aria-label="Facebook"
-            href="https://www.facebook.com/coderzacademy"
+            to="https://www.facebook.com/coderzacademy"
             className="spark-social-link w-inline-block"
-            target="_blank"
-            rel="noreferrer"
           >
             <div className="spark-social-icon-svg w-embed">
               <svg
@@ -76,7 +73,7 @@ function FooterLinks() {
                 />
               </svg>
             </div>
-          </a>
+          </Link>
         </div>
       </div>
     </div>

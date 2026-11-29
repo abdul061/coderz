@@ -1,17 +1,5 @@
 # Getting Started with Create React App
 
-## Certificate verification
-
-The certificate verification page is served at `/verify?token=<64-character-hex-token>`.
-The app uses `BrowserRouter`; `public/404.html` restores deep links for the existing
-GitHub Pages deployment, and `public/verify.html` forwards older QR links to the
-verification route. The route requests only public certificate fields from the
-verification API and does not persist the token in browser storage.
-
-After publishing, check the direct route and refresh it with an invalid test token.
-The source checkout used to prepare this integration did not contain Git metadata
-or deployment credentials, so publishing must run from the connected site repository.
-
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 ## Available Scripts
