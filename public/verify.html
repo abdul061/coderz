@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Certificate Verification | Coderz Academy</title>
+  </head>
+  <body>
+    <p>Opening certificate verification…</p>
+    <script>
+      (function () {
+        var token = new URL(window.location.href).searchParams.get('token');
+        var destination = '/verify';
+        if (token) destination += '?token=' + encodeURIComponent(token);
+        window.location.replace(destination);
+      })();
+    </script>
+  </body>
+</html>
