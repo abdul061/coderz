@@ -2182,9 +2182,14 @@ export const courses = [
       },
     ],
   },
+
+
+
+
+
   {
   id: "Cybersecurity – Detailed Syllabus",
-  category: "CyberSecurity",
+  category: "Cybersecurity",
   title: "Cybersecurity – Detailed Syllabus",
   duration: "6 Months",
   icon: "shield-check",
@@ -2388,7 +2393,7 @@ export const courses = [
 },
 {
   id: "Cloud Computing – Detailed Syllabus",
-  category: "CloudComputing",
+  category: "Cybersecurity",
   title: "Cloud Computing – Detailed Syllabus",
   duration: "3 Months",
   icon: "cloud",

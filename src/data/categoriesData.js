@@ -57,4 +57,12 @@ export const categories = [
     duration: "Multiple Programs",
     icon: "mobile"
 },
+{
+  slug: "CyberSecurity",
+  title: "Cybersecurity",
+  whoCanJoin: "Beginners, Students, Job Seekers, Aspiring Ethical Hackers and Security Analysts",
+  build: "Develop practical cybersecurity skills in ethical hacking, network security, vulnerability assessment, web application security, SOC operations, and digital forensics.",
+  duration: "Multiple Programs",
+  icon: "shield-check"
+},
 ];

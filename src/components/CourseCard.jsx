@@ -37,7 +37,7 @@ import np from '../assets/image/Notepad.png'
 import mspaint from '../assets/image/mspaint.png'
 import tally from '../assets/image/tally.png'
 import powerbi from '../assets/image/powerbi.png'
-
+import security from "../assets/image/security.png";
 /* ===============================
    TECH ICON MAP
 ================================ */
@@ -84,7 +84,7 @@ const mainIcons = {
   officeandbusiness:(<img src={officeandbusiness} />),
   design:(<img src={design} />),
   mobile:(<img src={mobile} />),
-
+  security: <img src={security} alt="Cybersecurity" className="main-course-img" />,
 
 };
 
