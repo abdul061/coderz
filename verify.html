@@ -12,7 +12,7 @@
     <script>
       (function () {
         var token = new URL(window.location.href).searchParams.get('token');
-        var destination = '/verify';
+        var destination = '#/verify-certificate';
         if (token) destination += '?token=' + encodeURIComponent(token);
         window.location.replace(destination);
       })();
